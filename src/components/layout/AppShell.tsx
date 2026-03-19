@@ -10,9 +10,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <h1 className="truncate text-xl font-semibold tracking-tight text-slate-50">
                 Cache Inspector Dashboard
               </h1>
-              <p className="mt-1 text-sm text-slate-400">
-                Grafana-like demo: token, live metrics, cache view, request log
-              </p>
             </div>
             <div className="hidden sm:block text-xs text-slate-500">
               localStorage • polling • basic safety

@@ -21,7 +21,6 @@ async function timedFetch(url: string, init?: RequestInit) {
   const t0 = performance.now();
   try {
     const res = await fetch(url, init);
-    // Read some body to make it realistic; ignore content.
     await res.text().catch(() => undefined);
     const t1 = performance.now();
     return { ok: res.ok, httpStatus: res.status, latencyMs: Math.round(t1 - t0) };
@@ -44,7 +43,6 @@ export function useRequestLog(pollMs: number = 5000, maxEntries: number = 10) {
   const runRequest = async () => {
     const atMs = Date.now();
 
-    // Small controlled failure rate to make "error" filter testable.
     const shouldFail = Math.random() < 0.2;
     const url = shouldFail ? `${endpoint}-does-not-exist` : endpoint;
 

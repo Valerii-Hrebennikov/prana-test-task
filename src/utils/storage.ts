@@ -60,7 +60,6 @@ export function removeItemWithMeta(key: string, storage: Storage = window.localS
 
 export function clearStorageWithMeta(storage: Storage = window.localStorage) {
   storage.clear();
-  // storage.clear() deletes META_KEY too, so nothing else to do.
 }
 
 export type StorageEntry = {

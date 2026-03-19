@@ -2,9 +2,9 @@ import { useMemo, useState } from "react";
 import { useInterval } from "./useInterval";
 
 export type LiveMetrics = {
-  cpu: number; // 0..100
-  memory: number; // 0..100
-  activeSessions: number; // >=0
+  cpu: number; 
+  memory: number; 
+  activeSessions: number; 
 };
 
 export type LiveMetricsSeries = {

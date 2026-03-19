@@ -24,7 +24,7 @@ export function useSessionToken() {
     let token = localStorage.getItem(TOKEN_KEY);
     let createdAtMs = getWrittenAtMs(TOKEN_KEY) ?? 0;
     if (!token) {
-      token = randomTokenHex(32); // 64 hex chars
+      token = randomTokenHex(32); 
       createdAtMs = Date.now();
       setItemWithMeta(TOKEN_KEY, token, localStorage, createdAtMs);
     } else if (!createdAtMs) {
@@ -49,7 +49,6 @@ export function useSessionToken() {
 
   const clearCache = () => {
     localStorage.clear();
-    // regenerate token immediately
     const token = randomTokenHex(32);
     const createdAtMs = Date.now();
     setItemWithMeta(TOKEN_KEY, token, localStorage, createdAtMs);

@@ -4,7 +4,7 @@ export function ProgressBar({
   value,
   tone = "sky",
 }: {
-  value: number; // 0..100
+  value: number; 
   tone?: "sky" | "amber" | "emerald";
 }) {
   const v = Math.max(0, Math.min(100, value));

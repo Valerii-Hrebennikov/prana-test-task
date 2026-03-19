@@ -11,12 +11,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 Cache Inspector Dashboard
               </h1>
             </div>
-            <div className="hidden sm:block text-xs text-slate-500">
-              localStorage • polling • basic safety
-            </div>
           </div>
         </header>
-        <main className="grid grid-cols-1 gap-4 lg:grid-cols-12">{children}</main>
+        <main className="flex flex-col gap-4 lg:grid-cols-12">{children}</main>
       </div>
     </div>
   );

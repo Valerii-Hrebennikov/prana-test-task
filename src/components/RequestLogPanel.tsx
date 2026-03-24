@@ -33,9 +33,9 @@ export function RequestLogPanel() {
     >
       <div className="flex flex-col gap-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="text-xs text-slate-400">
+          {/* <div className="text-xs text-slate-400">
             Last {Math.min(10, entries.length)} requests (auto every 5s)
-          </div>
+          </div> */}
           <div className="flex items-center gap-2">
             <div className="text-[11px] font-semibold tracking-wide text-slate-400">
               Filter
